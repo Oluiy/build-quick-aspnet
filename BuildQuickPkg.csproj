@@ -15,8 +15,27 @@
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>BuildQuickPkg</ToolCommandName>
     <PackageId>BuildQuickPkg</PackageId>
-    <Version>1.1.1</Version>
+    <Version>1.1.2</Version>
     <PackageReleaseNotes><![CDATA[
+
+1.1.2
+
+New:
+- net11.0 target framework (.NET 11, supported until 14 Nov 2028).
+- `BuildQuickPkg new` adds `using System;`, `System.Collections.Generic`, `System.Linq` and
+  `System.Threading.Tasks` when the project doesn't have ImplicitUsings enabled.
+
+Changed:
+- The framework prompt now defaults to net10.0 (LTS) and labels net8.0/net9.0 as out of support.
+- The tool now runs on .NET 10 or newer.
+
+Fixes:
+- Generation failed on machines with the .NET 11 SDK ("Solution folder 'src' already contains
+  a project with the filename ...").
+- The tool failed to start on machines without the exact .NET runtime it was built for.
+- Documentation links now work both on the docs site and on GitHub.
+
+
 
 1.1.1
 
