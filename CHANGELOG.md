@@ -4,7 +4,7 @@ Every notable change to BuildQuickPkg, newest first. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/). Each version links to its tag on GitHub.
 
-## [Unreleased]
+## [1.1.2] - 2026-12-08
 
 ### Added
 - **`net11.0` target framework.** .NET 11 shipped on 10 Nov 2026 (STS, supported until
